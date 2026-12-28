@@ -48,6 +48,7 @@ Glossary Repos: https://github.com/PECommunity/platform-engineering-glossary
 - KnoxOps https://knoxops.app/?invite_token=GITHUB26 AI-native ops agent that gives AI agents production-safe execution with human review and a built-in knowledge graph.
 - emisar https://github.com/AndrewDryga/emisar Gives AI agents a controlled way to work on servers through defined actions, policy checks, optional approvals, and host-side validation.
 - CNCF wasmCloud https://wasmcloud.com/ CNCF Incubating multi-tenant sandbox for running WebAssembly components on Kubernetes, in the cloud and at the edge.
+- Cosmonic Control https://cosmonic.com/control/ Kubernetes-native WebAssembly platform that runs sandboxed components on any cluster through custom resources, with credential brokering, workload identity, policy sets, built-in ingress and high availability. Closed source, built with CNCF wasmCloud.
 
 ## <span id="3">3. Conf/Event  会议/活动</span>
 - PlatformCon https://platformcon.com 
